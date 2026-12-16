@@ -20,6 +20,7 @@ prost-codec = ["raft/prost-codec"]
 
 # Make sure to synchronize updates with Raft.
 [dependencies]
+rustc-hash = "1.1.0"
 raft = { path = "..", default-features = false }
 raft-proto = { path = "../proto", default-features = false }
 fail = { version = "0.4", optional = true }
@@ -28,7 +29,6 @@ slog = "2.2"
 
 [dev-dependencies]
 criterion = "0.3"
-fxhash = "0.2.1"
 lazy_static = "1"
 protobuf = "2"
 regex = "1"
